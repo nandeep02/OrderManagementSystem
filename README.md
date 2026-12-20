@@ -125,6 +125,9 @@ mvn spring-boot:run
 ```text
 http://localhost:2026/swagger-ui/index.html
 ```
+
+swagger 1.png
+
 ## Developer
 
 **Nandeep S**  
