@@ -125,11 +125,21 @@ mvn spring-boot:run
 ```text
 http://localhost:2026/swagger-ui/index.html
 ```
-
 ## Developer
 
-**Nandeep S**
+**Nandeep S**  
+Java Full Stack Developer | MCA Graduate
 
-GitHub: https://github.com/nandeep02
+- GitHub: https://github.com/nandeep02
+- LinkedIn: https://www.linkedin.com/in/nandeeps02/
 
-LinkedIn: https://www.linkedin.com/in/nandeeps02/
+## Future Enhancements
+
+- Add email notifications for order updates.
+- Implement advanced reporting and analytics.
+- Add automated unit and integration testing.
+- Deploy the application to a cloud platform.
+
+## License
+
+This project is developed for learning and portfolio purposes.
