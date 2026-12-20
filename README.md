@@ -1,22 +1,23 @@
 # Order Management System
 
-A RESTful Order Management System built using **Java, Spring Boot, Spring Data JPA, and PostgreSQL**. The application provides secure order management with JWT authentication, role-based authorization, and user-specific order ownership.
+A RESTful Order Management System developed using **Java 17, Spring Boot, Spring Security, JWT Authentication, and PostgreSQL**.
 
-## Features
+This project provides secure order management APIs with role-based access control, user-specific order ownership, validation, exception handling, pagination, sorting, searching, and filtering.
 
-- Complete CRUD operations for orders
-- JWT-based user authentication
-- User registration and login
-- Role-based access control (USER and ADMIN)
-- BCrypt password encryption
-- Order ownership and user-specific access
-- Pagination and sorting
-- Search orders by customer and product
-- Filter orders by status and price range
-- DTO-based request and response handling
-- Input validation and global exception handling
-- Logging using SLF4J
-- API documentation using Swagger/OpenAPI
+## Key Features
+
+- Complete CRUD operations for orders.
+- User registration and login using JWT authentication.
+- Role-based authorization (USER and ADMIN).
+- BCrypt password encryption.
+- User-specific order ownership.
+- Pagination and sorting.
+- Search orders by customer name and product name.
+- Filter orders by status and price range.
+- DTO-based request validation.
+- Global exception handling.
+- Application logging using SLF4J.
+- API documentation using Swagger/OpenAPI.
 
 ## Technologies Used
 
