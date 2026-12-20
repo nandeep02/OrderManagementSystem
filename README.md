@@ -75,23 +75,56 @@ After starting the application, open:
 
 `http://localhost:2026/swagger-ui/index.html`
 
-## How to Run the Project
+## Installation and Setup
 
-1. Clone the repository:
+### Prerequisites
 
-   `git clone https://github.com/nandeep02/OrderManagementSystem.git`
+- Java 17 or higher
+- Maven
+- PostgreSQL
+- Eclipse IDE or another Java IDE
+- Postman (optional)
 
-2. Import the project into Eclipse as an existing Maven project.
+### 1. Clone the Repository
 
-3. Create a PostgreSQL database.
+```bash
+git clone https://github.com/nandeep02/OrderManagementSystem.git
+```
 
-4. Configure your database username, password, database URL, and JWT secret in `application.properties`.
+### 2. Configure PostgreSQL
 
-5. Update Maven dependencies.
+Create a database named:
 
-6. Run `OrderManagementSystemApplication.java`.
+```sql
+CREATE DATABASE order_management;
+```
 
-7. Test the APIs using Postman or Swagger UI.
+### 3. Configure Environment Variables
+
+Set the following environment variables before running the application:
+
+```properties
+DB_URL=jdbc:postgresql://localhost:5432/order_management
+DB_USERNAME=postgres
+DB_PASSWORD=your_database_password
+JWT_SECRET=your_base64_encoded_secret
+```
+
+Use your own credentials. Never commit actual passwords or secrets.
+
+### 4. Run the Application
+
+Run the main Spring Boot application class from Eclipse, or use:
+
+```bash
+mvn spring-boot:run
+```
+
+### 5. Access Swagger UI
+
+```text
+http://localhost:2026/swagger-ui/index.html
+```
 
 ## Developer
 
