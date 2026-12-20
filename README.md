@@ -125,8 +125,9 @@ mvn spring-boot:run
 ```text
 http://localhost:2026/swagger-ui/index.html
 ```
+<img width="1897" height="845" alt="swagger 1" src="https://github.com/user-attachments/assets/5343a1bc-ac4a-4f84-b1f4-3cd33781350e" />
 
-swagger 1.png
+<img width="1890" height="807" alt="swagger 2" src="https://github.com/user-attachments/assets/00088723-90fc-4f4d-9de6-5ca20147b6b8" />
 
 ## Developer
 
